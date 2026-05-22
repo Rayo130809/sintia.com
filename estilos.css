@@ -1,0 +1,199 @@
+:root {
+    --sintia-primary-bg: #ffffff;
+    --sintia-secondary: #41c4c4;
+    --sintia-accent: #6017dc;
+    --sintia-text-dark: #000000;
+    --sintia-text-light: #ffffff;
+    --sintia-font-family: "Satoshi", sans-serif;
+}
+
+/* Configuración global */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--sintia-font-family);
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Contenedor principal */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Tarjeta login */
+.login-card {
+    background: #fff;
+    width: 100%;
+    max-width: 420px;
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    border: 1px solid rgba(65, 196, 196, 0.1);
+}
+
+/* Encabezado */
+.login-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.login-logo {
+    width: 180px;
+    margin-bottom: 1rem;
+}
+
+.login-title {
+    color: var(--sintia-accent);
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: .5rem;
+}
+
+.login-subtitle {
+    color: #666;
+    font-size: .95rem;
+}
+
+/* Inputs */
+.input-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(65, 196, 196, 0.2);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.input-group:focus-within {
+    border-color: var(--sintia-secondary);
+    box-shadow: 0 0 0 4px rgba(65, 196, 196, 0.15);
+}
+
+.input-group-text {
+    background: rgba(65, 196, 196, 0.1);
+    color: var(--sintia-secondary);
+    padding: 14px;
+    border: none;
+}
+
+.form-control {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 14px;
+    font-size: 1rem;
+}
+
+/* Botón mostrar contraseña */
+.toggle-password {
+    border: none;
+    background: transparent;
+    padding: 14px;
+    cursor: pointer;
+    color: #666;
+}
+
+/* Links */
+.forgot-password {
+    display: inline-block;
+    margin-top: 6px;
+    color: var(--sintia-secondary);
+    text-decoration: none;
+    font-size: .9rem;
+    transition: .3s;
+}
+
+.forgot-password:hover {
+    color: var(--sintia-accent);
+    text-decoration: underline;
+}
+
+/* Botón login */
+.btn-login {
+    width: 100%;
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    background: linear-gradient(
+        135deg,
+        var(--sintia-secondary),
+        var(--sintia-accent)
+    );
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+    margin-top: 1rem;
+}
+
+.btn-login:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(65, 196, 196, 0.35);
+}
+
+/* Divider */
+.divider {
+    text-align: center;
+    margin: 1.5rem 0;
+    position: relative;
+}
+
+.divider::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: #ddd;
+}
+
+.divider span {
+    background: white;
+    padding: 0 10px;
+    position: relative;
+    color: #666;
+}
+
+/* Botones sociales */
+.social-login-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.btn-social {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    transition: .3s;
+    font-weight: 500;
+}
+
+.btn-social:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .login-card {
+        padding: 2rem;
+    }
+
+    .login-title {
+        font-size: 1.6rem;
+    }
+
+    .social-login-buttons {
+        grid-template-columns: 1fr;
+    }
+}
